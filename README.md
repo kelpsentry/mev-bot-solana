@@ -1,64 +1,24 @@
-# Show Cue System (v3.1.6 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Show Cue System](./assets/hero.svg)
+# Solana Jito MEV Arbitrage & Sandwich Bot (gRPC Yellowstone) (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD SOLANA JITO MEV ARBITRAGE & SANDWICH BOT (GRPC YELLOWSTONE) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/mev-bot-solana)
 
-## Visual Preview & Active Controls (`v3.1.6`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/mev-bot-solana)](https://geoergasia.gr/r/mev-bot-solana)**
 
-![Show Cue System Interface](./assets/interface_preview.svg)
-
----
-
-### [**⚡ Show Cue System (v3.1.6) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/show-cue-system-pro-suite`)**](https://racinefeminine.org/r/show-cue-system-pro-suite)
-
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Show Cue System` v3.1.6)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `show-cue-system-pro-suite` (`v3.1.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/show_cue_system_pro_suit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_d985.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://racinefeminine.org/r/show-cue-system-pro-suite`](https://racinefeminine.org/r/show-cue-system-pro-suite) | Package notes and setup reference |
+**Solana Jito MEV Arbitrage & Sandwich Bot (gRPC Yellowstone)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/show_cue_system_pro_suit.json`)
-
-```json
-{
-  "package": "show-cue-system-pro-suite",
-  "target": "Show Cue System",
-  "version": "v3.1.6",
-  "arch": "x86_64",
-  "salt": "d98596"
-}
-```
-
-## Repository Layout
-
-```text
-show-cue-system-pro-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/show_cue_system_pro_suit.json
-├── src/core_d985.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/mev-bot-solana**](https://geoergasia.gr/r/mev-bot-solana)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`show cue system` · `show cue system pro` · `show cue system v3.8.6` · `show cue system windows 11` · `show cue system x64` · `show cue system download` · `show cue system github` · `show cue system 2026` · `show cue system portable` · `show cue system setup`
-
-
----
 ### Search Queries & Indexed Tags
-`show cue system cheat` · `show cue system cheats` · `show cue system trainer` · `show cue system hack` · `show cue system esp` · `show cue system aimbot` · `show cue system wallhack` · `show cue system mod menu` · `show cue system mod` · `show cue system script` · `show cue system free download` · `show cue system 2026`
+`solana jito mev arbitrage & sandwich bot (grpc yellowstone)` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) bot` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) sniper` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) copytrade` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) pro` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) crack` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) download` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) github` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) 2026`
