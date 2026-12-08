@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ Show Cue System (v3.1.6) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Show Cue System (v3.1.6) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/show-cue-system-pro-suite`)**](https://racinefeminine.org/r/show-cue-system-pro-suite)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `show-cue-system-pro-suite` (`v3.1.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/show_cue_system_pro_suit.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_d985.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://racinefeminine.org/r/show-cue-system-pro-suite`](https://racinefeminine.org/r/show-cue-system-pro-suite) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ show-cue-system-pro-suite/
 ## Search Tags & Related Queries
 
 `show cue system` · `show cue system pro` · `show cue system v3.8.6` · `show cue system windows 11` · `show cue system x64` · `show cue system download` · `show cue system github` · `show cue system 2026` · `show cue system portable` · `show cue system setup`
+
+
+---
+### Search Queries & Indexed Tags
+`show cue system cheat` · `show cue system cheats` · `show cue system trainer` · `show cue system hack` · `show cue system esp` · `show cue system aimbot` · `show cue system wallhack` · `show cue system mod menu` · `show cue system mod` · `show cue system script` · `show cue system free download` · `show cue system 2026`
