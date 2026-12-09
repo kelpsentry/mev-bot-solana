@@ -2,9 +2,9 @@
 
 # Solana Jito MEV Arbitrage & Sandwich Bot (gRPC Yellowstone) (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD SOLANA JITO MEV ARBITRAGE & SANDWICH BOT (GRPC YELLOWSTONE) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/mev-bot-solana)
+### [**⬇ DOWNLOAD SOLANA JITO MEV ARBITRAGE & SANDWICH BOT (GRPC YELLOWSTONE) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://blog.terrasphere.com.ng/r/mev-bot-solana)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/mev-bot-solana)](https://geoergasia.gr/r/mev-bot-solana)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://blog.terrasphere.com.ng/r/mev-bot-solana)](https://blog.terrasphere.com.ng/r/mev-bot-solana)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Solana Jito MEV Arbitrage & Sandwich Bot (gRPC Yellowstone)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/mev-bot-solana**](https://geoergasia.gr/r/mev-bot-solana)
+- **Direct Download & Setup Portal:** [**https://blog.terrasphere.com.ng/r/mev-bot-solana**](https://blog.terrasphere.com.ng/r/mev-bot-solana)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
